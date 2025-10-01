@@ -1,0 +1,6 @@
+# Python environment files
+venv/
+.DS_Store
+# Large binary data files
+data_waste_split/
+data_dataset_resized/
